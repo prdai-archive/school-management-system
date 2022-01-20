@@ -1,11 +1,13 @@
-import warnings
 import base64
-import smtplib
-from email.mime.text import MIMEText
-import random
 import datetime
-from twilio.rest import Client
+import random
+import smtplib
+import warnings
+from email.mime.text import MIMEText
+
 import requests
+from twilio.rest import Client
+
 from API.db.azure_sql import *
 from API.db.azure_storage import *
 
@@ -127,7 +129,8 @@ class Help_Funcs:
         account_sid = "REMOVED"
         auth_token = "REMOVED"
         client = Client(account_sid, auth_token)
-        message = client.messages.create(body=msg, from_="+13132468800", to=number)
+        message = client.messages.create(
+            body=msg, from_="+13132468800", to=number)
         return message.sid
         # return "Testing"
 
