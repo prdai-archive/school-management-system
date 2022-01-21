@@ -18,7 +18,7 @@ class Azure_Storage:
         argument -- description
         Return: return_description
         """
-        self.connection_str = """DefaultEndpointsProtocol=https;AccountName=helpyoulearnstuff;AccountKey=REMOVED;EndpointSuffix=core.windows.net"""
+        self.connection_str = """DefaultEndpointsProtocol=https;AccountName=myschoolms;AccountKey=REMOVED;EndpointSuffix=core.windows.net"""
         self.blob_service_client = BlobServiceClient.from_connection_string(
             conn_str=self.connection_str
         )
